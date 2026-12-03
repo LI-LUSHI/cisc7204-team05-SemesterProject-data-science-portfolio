@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LI LU SHI (MC639271) · Data Science Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #1b263b;
+      --muted: #475569;
+      --accent: #b45309;
+      --border: #e2e8f0;
+      --link: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--ink);
+      color: #fff;
+      padding: 48px 24px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .kicker {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 32px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 16px;
+      max-width: 720px;
+    }
+    main {
+      padding: 32px 0 56px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .card h2, .card h3 {
+      margin-top: 0;
+      color: var(--ink);
+    }
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .card h3 {
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .stat {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 4px 0;
+    }
+    ul {
+      margin: 8px 0 0 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 6px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .fig-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+    .fig-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .fig-caption {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      background: #fbbf24;
+      color: #1b263b;
+    }
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .btn:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="kicker">CISC7204 · Data Science &amp; Data Visualization · Class A · Team 05</div>
+      <h1>LI LU SHI (MC639271) — Data Science Portfolio</h1>
+      <p class="subtitle">
+        Semester Project: <strong>Crime and House Prices in London Boroughs</strong> (2016–2018, n = 32 boroughs).
+        Exploring why a naive positive correlation (Spearman &rho; = 0.470) shifts under robustness, denominator, geography, and offence-type checks.
+      </p>
+      <div class="btn-row">
+        <a class="btn" href="https://github.com/DeoxysD/cisc7204-london-boroughs" target="_blank">Team GitHub Repository</a>
+        <a class="btn secondary" href="cisc7204-Class_A-Team_05-FinalReport.pdf" target="_blank">Final Report (PDF)</a>
+        <a class="btn secondary" href="cisc7204-Class_A-Team_05-FinalPPT.pptx" target="_blank">Final Presentation (PPTX)</a>
+        <a class="btn secondary" href="cisc7204-Class_A-Team_05-FinalProjectArchive.zip" target="_blank">Project Archive (ZIP)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>My Role &amp; Lead Product</h3>
+        <div class="stat">&rho; = 0.252 (p = 0.168)</div>
+        <p style="margin:6px 0 8px 0; color:var(--muted);">
+          <strong>Project Analyst (Robustness, References &amp; Packaging)</strong>
+        </p>
+        <ul>
+          <li>Tested raw crime count vs. house price (&rho; drops from 0.470 to 0.252, non-significant).</li>
+          <li>Checked sensitivity without Westminster to verify no single borough drives the sign.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Second Product &amp; QA</h3>
+        <div class="stat">11 APA References</div>
+        <p style="margin:6px 0 8px 0; color:var(--muted);">
+          <strong>Documentation, Sources &amp; Packaging</strong>
+        </p>
+        <ul>
+          <li>Compiled APA 7th edition references (Report Appendix D) &amp; verified MPS 2016–2018 extract.</li>
+          <li>Verified <code>FinalProjectArchive.zip</code> &amp; co-organised Session 01 Q&amp;A (11 Nov 2026).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Team Key Findings</h3>
+        <div class="stat">&rho; = 0.470 (n = 32)</div>
+        <p style="margin:6px 0 8px 0; color:var(--muted);">
+          <strong>Baseline vs. Measurement Choices</strong>
+        </p>
+        <ul>
+          <li>Earnings partialled out: &rho; falls to 0.243.</li>
+          <li>Daytime denominator (<code>residents + k &times; jobs</code>): flips negative near k &approx; 1.22.</li>
+          <li>Inner (+0.83) vs. Outer (&minus;0.29) London; Burglary (+0.74) vs. Criminal Damage (&minus;0.35).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:24px;">
+      <h2>Visualizations</h2>
+      <div class="fig-grid">
+        <div class="fig-box">
+          <img src="crime_vs_house_price.png" alt="Crime rate vs average house price" />
+          <div class="fig-caption">Baseline relationship across 32 London boroughs (2016–2018 means).</div>
+        </div>
+        <div class="fig-box">
+          <img src="earnings_on_both_sides.png" alt="Earnings sit on both sides" />
+          <div class="fig-caption">Comparison of crime rate, median earnings, and raw crime count correlations.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Project Artifacts &amp; Team Repository Links</h2>
+      <ul>
+        <li><strong>Main Analysis Notebook:</strong> <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/notebooks/CISC7204-Team05-Analysis.ipynb" target="_blank">notebooks/CISC7204-Team05-Analysis.ipynb</a></li>
+        <li><strong>Initial EDA Notebook:</strong> <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/notebooks/01_eda.ipynb" target="_blank">notebooks/01_eda.ipynb</a></li>
+        <li><strong>Documentation:</strong> <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/README.md" target="_blank">README.md</a> · <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/CODEBOOK.md" target="_blank">CODEBOOK.md</a> · <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/requirements.txt" target="_blank">requirements.txt</a></li>
+        <li><strong>Datasets:</strong> <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/tree/main/data" target="_blank">data/ folder</a> (<a href="https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/data/DESCRIPTION.md" target="_blank">DESCRIPTION.md</a>, monthly &amp; yearly housing tables, MPS crime extract, 2016–2018 summary)</li>
+        <li><strong>Analysis Figures:</strong> <a href="https://github.com/DeoxysD/cisc7204-london-boroughs/tree/main/figures/analysis" target="_blank">figures/analysis/</a> (Figures 1–6)</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    CISC7204 · University of Macau · LI LU SHI (MC639271) · Class A - Team 05
+  </footer>
+</body>
+</html>
+
