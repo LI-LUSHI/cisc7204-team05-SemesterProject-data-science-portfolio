@@ -93,9 +93,9 @@ Run all cells. The notebook looks for `data/` in the current directory, then in 
 
 This repository is the project linked from [the portfolio site](https://deoxysd.github.io/data-science-portfolio/). The semester project is ongoing.
 
-![Crime rate and house price](figures/crime_vs_house_price.png)
+![Crime rate and house price]([figures/crime_vs_house_price.png](https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/figures/crime_vs_house_price.png))
 
-![Earnings on both sides](figures/earnings_on_both_sides.png)
+![Earnings on both sides](https://github.com/DeoxysD/cisc7204-london-boroughs/blob/main/figures/figures/earnings_on_both_sides.png)
 
 
 ## Full project archive
