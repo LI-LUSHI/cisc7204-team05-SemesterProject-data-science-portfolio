@@ -1,6 +1,4 @@
 # cisc7204-team05-SemesterProject-data-science-portfolio
-## CISC7204 Semester Project — Crime and House Prices in London Boroughs
-
 - **Team Repository:** [DeoxysD/cisc7204-london-boroughs](https://github.com/DeoxysD/cisc7204-london-boroughs) (CISC7204 Class A · Team 05)
 - **My Role (LI LU SHI, MC639271):** Project Analyst — Robustness Checks (Count vs. Rate & Without Westminster), APA 7th References, and Final Submission Packaging
 
