@@ -35,7 +35,7 @@
 
 # Crime and house prices in London boroughs
 
-**FANZIQIAN** (Ziqian Fan) · MC63582 · CISC7204 Class A · Team 05
+CISC7204 Class A · Team 05
 
 ## Research question
 
